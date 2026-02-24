@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driveline Auto — Coming Soon | Fitment You Can Trust</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .form-group textarea { width: 100%; padding: 0.75rem; background-color: var(--bg-tertiary); border: 1px solid var(--border-color); border-radius: 4px; color: var(--text-primary); font-size: 1rem; font-family: inherit; min-height: 120px; resize: vertical; }
+        .form-group textarea:focus { outline: none; border-color: var(--accent-blue); }
+        .checkbox-group { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 0.5rem; }
+        .checkbox-label { display: flex; align-items: center; gap: 0.5rem; color: var(--text-secondary); cursor: pointer; }
+        .checkbox-label input { width: auto; margin: 0; }
+        .launch-cta { margin-top: 1.5rem; }
+        .launch-section { padding: 3rem 0; }
+        .launch-section:nth-child(even) { background-color: var(--bg-secondary); }
+        .launch-section h2 { text-align: center; font-size: 1.75rem; margin-bottom: 1rem; }
+        .launch-section .section-subtitle { text-align: center; color: var(--text-secondary); max-width: 600px; margin: 0 auto 2rem; }
+        .launch-form-card { background-color: var(--bg-tertiary); padding: 2rem; border-radius: 8px; border: 1px solid var(--border-color); max-width: 560px; margin: 0 auto; }
+        .preorder-btn { width: 100%; text-align: center; margin-top: 1rem; }
+        .launch-nav .nav-link.active { color: var(--text-primary); }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Driveline Auto</h1>
+                <p class="tagline">Trust. Accuracy. Fitment.</p>
+            </div>
+            <nav class="nav launch-nav">
+                <a href="launch.html" class="nav-link active">Launch</a>
+                <a href="index.html" class="nav-link">Go to main site</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2 class="hero-title">Never Buy the Wrong Part Again.</h2>
+                <p class="hero-subtitle">Driveline Auto is a fitment tool that helps you choose the right parts for your vehicle — so you stop wasting money on stuff that doesn’t fit or doesn’t match how you drive. <strong>Right now we’re focused mostly on Toyota Tacomas</strong>; we’d love to hear which other vehicles you’d want to see next.</p>
+                <div class="hero-features">
+                    <div class="feature">
+                        <div class="feature-icon">✓</div>
+                        <p>Get fitment advice tailored to your truck and goals</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">✓</div>
+                        <p>Know tradeoffs (rubbing, MPG, ride) before you buy</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">✓</div>
+                        <p>Honest recommendations, no sales pressure</p>
+                    </div>
+                </div>
+                <a href="#plans" class="btn btn-primary btn-large">See plans & preorder</a>
+            </div>
+        </section>
+
+        <section class="launch-section" id="problem">
+            <div class="container">
+                <h2>The problem we solve</h2>
+                <p class="section-subtitle">Buying the wrong part is expensive and frustrating. Wrong tire size, wrong offset, wrong lift — you end up with rubbing, bad ride, or returns. Our site is built first for <strong>Tacoma owners</strong>; we’re expanding based on what you ask for.</p>
+                <div class="trust-grid" style="max-width: 800px; margin: 0 auto;">
+                    <div class="trust-card">
+                        <h4>Right part, first time</h4>
+                        <p>Our fitment tool and guides help you pick parts that actually fit your vehicle and use case.</p>
+                    </div>
+                    <div class="trust-card">
+                        <h4>No guesswork</h4>
+                        <p>Clear recipes and tradeoffs so you know what to expect before you spend.</p>
+                    </div>
+                    <div class="trust-card">
+                        <h4>Built for real use</h4>
+                        <p>Whether you daily drive, overland, or just want a sensible upgrade — we match advice to your situation.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="launch-section" id="who">
+            <div class="container">
+                <h2>Who would use a fitment tool?</h2>
+                <p class="section-subtitle">Help us understand who this is for. Select any that apply (optional).</p>
+                <div class="launch-form-card">
+                    <form id="whoForm" class="launch-form">
+                        <div class="form-group">
+                            <p style="margin-bottom: 0.5rem; color: var(--text-primary);">I would use a fitment tool as a:</p>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label"><input type="checkbox" name="who" value="Daily driver"> Daily driver</label>
+                                <label class="checkbox-label"><input type="checkbox" name="who" value="Overlander"> Overlander / weekend camper</label>
+                                <label class="checkbox-label"><input type="checkbox" name="who" value="Off-road enthusiast"> Off-road enthusiast</label>
+                                <label class="checkbox-label"><input type="checkbox" name="who" value="Fleet or commercial"> Fleet / commercial</label>
+                                <label class="checkbox-label"><input type="checkbox" name="who" value="Just researching"> Just researching builds</label>
+                                <label class="checkbox-label"><input type="checkbox" name="who" value="Other"> Other</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="whoEmail">Your email (optional)</label>
+                            <input type="email" id="whoEmail" name="email" placeholder="you@example.com">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send to Driveline</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="launch-section pricing-section" id="plans">
+            <div class="container">
+                <h2>Plans — Preorder or get notified</h2>
+                <p class="section-subtitle">Choose a plan and we’ll note your interest. When we launch, you’ll be in the loop. Emails go to driveline217@gmail.com.</p>
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3>Free</h3>
+                        <div class="price">$0<span>/month</span></div>
+                        <ul class="pricing-features">
+                            <li>Basic fitment advice</li>
+                            <li>20 questions per month</li>
+                            <li>Access to fitment recipes</li>
+                        </ul>
+                        <a href="mailto:driveline217@gmail.com?subject=Launch%20preorder%20-%20Free%20plan&body=I'm%20interested%20in%20the%20Free%20plan.%0A%0AMy%20email%20(optional):%20" class="btn btn-secondary preorder-btn">I'm interested — Free</a>
+                    </div>
+                    <div class="pricing-card featured">
+                        <div class="badge">Popular</div>
+                        <h3>Pro</h3>
+                        <div class="price">$7<span>/month</span></div>
+                        <ul class="pricing-features">
+                            <li>Better advice & complex questions</li>
+                            <li>150 questions per month</li>
+                            <li>Detailed product comparisons</li>
+                            <li>Priority responses</li>
+                        </ul>
+                        <a href="mailto:driveline217@gmail.com?subject=Launch%20preorder%20-%20Pro%20plan&body=I'm%20interested%20in%20the%20Pro%20plan%20(%247%2Fmonth).%0A%0AMy%20email%20(optional):%20" class="btn btn-primary preorder-btn">Preorder — Pro</a>
+                    </div>
+                    <div class="pricing-card">
+                        <h3>Expert</h3>
+                        <div class="price">$25<span>/month</span></div>
+                        <ul class="pricing-features">
+                            <li>Unlimited questions</li>
+                            <li>Custom fitment scenarios</li>
+                            <li>Premium recommendations</li>
+                            <li>Highest priority support</li>
+                        </ul>
+                        <a href="mailto:driveline217@gmail.com?subject=Launch%20preorder%20-%20Expert%20plan&body=I'm%20interested%20in%20the%20Expert%20plan%20(%2425%2Fmonth).%0A%0AMy%20email%20(optional):%20" class="btn btn-secondary preorder-btn">Preorder — Expert</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="launch-section" id="suggestions">
+            <div class="container">
+                <h2>Suggestions</h2>
+                <p class="section-subtitle">Tell us what you’d want from a fitment tool. Your message will be sent to driveline217@gmail.com.</p>
+                <div class="launch-form-card">
+                    <form id="suggestionsForm" class="launch-form">
+                        <div class="form-group">
+                            <label for="suggestionsText">Your suggestions</label>
+                            <textarea id="suggestionsText" name="suggestions" placeholder="Features, improvements, or anything you'd like to see..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="suggestionsEmail">Your email (optional)</label>
+                            <input type="email" id="suggestionsEmail" name="email" placeholder="you@example.com">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send suggestion</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="launch-section" id="cars">
+            <div class="container">
+                <h2>Recommend cars you’d want to see</h2>
+                <p class="section-subtitle">The site is mostly for Tacomas right now. Which other vehicles would you want fitment support for? Recommend makes and models below — we’ll use your feedback to decide what to add. Replies go to driveline217@gmail.com.</p>
+                <div class="launch-form-card">
+                    <form id="carsForm" class="launch-form">
+                        <div class="form-group">
+                            <label for="carsText">Vehicles or models you’d recommend</label>
+                            <textarea id="carsText" name="cars" placeholder="e.g. 4Runner, F-150, Colorado, Jeep Gladiator..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="carsEmail">Your email (optional)</label>
+                            <input type="email" id="carsEmail" name="email" placeholder="you@example.com">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send to Driveline</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="launch-section" id="contact">
+            <div class="container">
+                <h2>Any other questions?</h2>
+                <p class="section-subtitle">Use the box below for anything else — questions, partnership, or feedback. We’ll get it at driveline217@gmail.com.</p>
+                <div class="launch-form-card">
+                    <form id="contactForm" class="launch-form">
+                        <div class="form-group">
+                            <label for="contactMessage">Your message</label>
+                            <textarea id="contactMessage" name="message" placeholder="Ask a question, say hi, or leave any feedback..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Your email (optional)</label>
+                            <input type="email" id="contactEmail" name="email" placeholder="you@example.com">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send to Driveline</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="launch-section">
+            <div class="container" style="text-align: center;">
+                <p class="section-subtitle">All messages go to <a href="mailto:driveline217@gmail.com" style="color: var(--accent-blue-light);">driveline217@gmail.com</a>.</p>
+                <a href="index.html" class="btn btn-secondary" style="margin-top: 1rem;">Go to main site</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Driveline Auto. Built for Tacoma owners, by Tacoma owners.</p>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            var email = 'driveline217@gmail.com';
+
+            function encodeBody(str) {
+                return encodeURIComponent((str || '').trim()).replace(/%0A/g, '%0D%0A');
+            }
+
+            document.getElementById('whoForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                var who = Array.from(this.querySelectorAll('input[name="who"]:checked')).map(function(c) { return c.value; }).join(', ');
+                var em = (this.querySelector('input[name="email"]') || {}).value || '';
+                var body = 'Who would use the fitment tool (selected):\n' + (who || '(none selected)') + '\n\nOptional email: ' + em;
+                window.location.href = 'mailto:' + email + '?subject=Launch%20-%20Who%20would%20use%20fitment%20tool&body=' + encodeBody(body);
+            });
+
+            document.getElementById('suggestionsForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                var text = (this.querySelector('#suggestionsText') || {}).value || '';
+                var em = (this.querySelector('#suggestionsEmail') || {}).value || '';
+                var body = 'Suggestion:\n' + text + '\n\nOptional email: ' + em;
+                window.location.href = 'mailto:' + email + '?subject=Launch%20-%20Suggestion&body=' + encodeBody(body);
+            });
+
+            document.getElementById('carsForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                var text = (this.querySelector('#carsText') || {}).value || '';
+                var em = (this.querySelector('#carsEmail') || {}).value || '';
+                var body = 'Recommended cars I\'d want to see:\n' + text + '\n\nOptional email: ' + em;
+                window.location.href = 'mailto:' + email + '?subject=Launch%20-%20Recommend%20cars%20to%20support&body=' + encodeBody(body);
+            });
+
+            document.getElementById('contactForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                var text = (this.querySelector('#contactMessage') || {}).value || '';
+                var em = (this.querySelector('#contactEmail') || {}).value || '';
+                var body = 'Message:\n' + text + '\n\nOptional email: ' + em;
+                window.location.href = 'mailto:' + email + '?subject=Launch%20-%20Question%20or%20feedback&body=' + encodeBody(body);
+            });
+        })();
+    </script>
+</body>
+</html>
